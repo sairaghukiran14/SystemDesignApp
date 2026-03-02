@@ -228,7 +228,7 @@ export default function SystemDesignUltimate() {
         <nav style={{
           position: "fixed", bottom: 0, left: 0, right: 0,
           height: BOTTOM_NAV_H,
-          background: "#0f172a",
+          background: "#ffffffff",
           borderTop: "1px solid #1e293b",
           display: "flex",
           zIndex: 300,
@@ -257,7 +257,7 @@ export default function SystemDesignUltimate() {
             borderTop: drawerOpen ? "2px solid #6366f1" : "2px solid transparent",
             fontFamily: "inherit",
           }}>
-            <span style={{ fontSize: 19 }}>{drawerOpen ? "✕" : "☰"}</span>
+            <span style={{ fontSize: 19, color: !drawerOpen ? "#000000ff" : "#000000ff" }}>{drawerOpen ? "✕" : "☰"}</span>
             <span style={{ fontSize: 10, fontWeight: 500, color: drawerOpen ? "#a5b4fc" : "#475569" }}>Browse</span>
           </button>
         </nav>

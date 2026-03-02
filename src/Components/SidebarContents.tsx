@@ -20,16 +20,47 @@ export const SidebarContents: FC<SidebarProps> = ({
 }) => (
   <div style={{ display: "flex", flexDirection: "column", height: "100%", background: T.bg, overflow: "hidden" }}>
     {/* Brand */}
-    <div style={{ padding: "5px", borderBottom: `1px solid ${T.border}`, flexShrink: 0 }}>
-      {/* <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
-        {/* <div style={{
+    <div style={{ padding: "16px", borderBottom: `1px solid ${T.border}`, flexShrink: 0 }}>
+      {/* <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }} >
+        <div style={{
           width: 34, height: 34, borderRadius: 10,
-          background: "linear-gradient(135deg,#6366f1,#ec4899)",
+          // background: "linear-gradient(135deg,#6366f1,#ec4899)",
           display: "flex", alignItems: "center", justifyContent: "center", fontSize: 16,
-        }}>🏗️</div>
-     
-     */}
-     
+        }}></div>
+        <div style={{ fontSize: 16, fontWeight: 800, color: T.text }}></div>
+      </div> */}
+
+
+      <div className="desktop-header">
+  <div
+    style={{
+      display: "flex",
+      alignItems: "center",
+      gap: 10,
+      marginBottom: 12,
+    }}
+  >
+    <div
+      style={{
+        width: 34,
+        height: 34,
+        borderRadius: 10,
+        display: "flex",
+        alignItems: "center",
+        justifyContent: "center",
+        fontSize: 16,
+      }}
+    ></div>
+
+    <div
+      style={{
+        fontSize: 16,
+        fontWeight: 800,
+        color: T.text,
+      }}
+    ></div>
+  </div>
+</div>
       <div style={{ display: "flex", gap: 3, background: T.subtle, borderRadius: 10, padding: 3 }}>
         {MODES.map(m => (
           <button key={m.id} onClick={() => setMode(m.id)} style={{
