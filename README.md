@@ -1,8 +1,6 @@
 # System Design Ultimate 🚀
 
-A comprehensive, interactive platform for learning and mastering System Design concepts, architectural patterns, and advanced distributed systems.
-
-![System Design Platform](https://raw.githubusercontent.com/sairaghukiran14/SystemDesignApp/main/src/assets/preview.png)
+A comprehensive, interactive platform for learning and mastering System Design concepts, architectural patterns, and advanced distributed systems.S
 
 ## ✨ Features
 
